@@ -1,0 +1,8 @@
+{
+  "name": "SerenityVision- Powered by, Kingdom AI ",
+  "description": "A photorealistic backyard visualizer that uses Gemini AI to analyze terrain slopes and generate custom swimming pool and landscaping designs superimposed on your property.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
